@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Registration</h1>
+
+<input id="studentId" placeholder="Student ID">
+<input id="name" placeholder="Name">
+<input id="course" placeholder="Course">
+<input id="email" placeholder="Email">
+
+<button onclick="registerStudent()">
+Register Student
+</button>
+
+<button onclick="viewStudents()">
+View Students
+</button>
+
+<p id="message"></p>
+
+<table border="1">
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Course</th>
+<th>Email</th>
+</tr>
+</thead>
+<tbody id="studentTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
